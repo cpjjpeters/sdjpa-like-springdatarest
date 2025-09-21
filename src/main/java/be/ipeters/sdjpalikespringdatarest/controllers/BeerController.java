@@ -16,7 +16,7 @@ import java.util.UUID;
 
 @RestController
 @Slf4j
-@RequestMapping("/api/v1/beers")
+@RequestMapping("/api/v1/beer")
 @RequiredArgsConstructor
 public class BeerController {
     
